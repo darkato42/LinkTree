@@ -1,29 +1,18 @@
 # LinkTree
-This is a bootstrap one page application devoloped for just sharing social links just replace with your
-details.
 
-To host you can use either<br>
-<b>Github Pages: </b> https://pages.github.com
-<br> or <br>
-<b>Netlify: </b> https://netlify.com
+Yulin Wu's link page, live at **https://bio.wu-yulin.com**.
 
-# Change Photos
-Line No: 5 This is favicon<br>
-Line No: 48 This will be your photo
+Two static pages, no build step:
 
-# Social Links
-Line No: 58 to 67 replace # with your desire link
+- `index.html`: the full list of links (profile photo, bio, one button per link).
+- `compact.html`: a single row of icons, for embedding.
 
-# Names
-Replace (Your Name) with Your Name <br>
-Replace (Your City) with Your City <br>
-Replace (Your Country) with Your Country Name<br>
+## Hosting
 
-# Gmali
-Line No: 74 replace (Your Mail) with your gmail without brackets 
+`bio.wu-yulin.com` is a Cloudflare-proxied CNAME to the Netlify site `bio-darkato.netlify.app`, which serves `master`.
 
-## Contact Me
-#### 👨‍💻 Irshad Ali<br>
-#### 📝 phonerefer@gmail.com or hello@phonerefer.com<br>
-#### 🌍 https://irshadali.site
+## Status
 
+This page is moving into [wu-yulin.com](https://github.com/darkato42/wu-yulin.com) as a dependency-free `/links` page. Once `bio.wu-yulin.com` points there, this repository will be retired.
+
+Originally forked from [irshad/LinkTree](https://github.com/irshad/LinkTree).
